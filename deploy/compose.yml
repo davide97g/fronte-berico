@@ -1,0 +1,63 @@
+# Fronte Berico on the homelab mini PC: nginx answers the tunnel and proxies /ws to the Godot
+# headless match server, which shares nginx's network namespace (no new subnet: Docker address
+# pools are exhausted). Bound to localhost; tunnel fronte.davideghiotto.it -> http://localhost:8805.
+name: fronte-berico
+
+services:
+  web:
+    image: nginx:1.30.8-alpine
+    container_name: fronte-berico-web
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - "127.0.0.1:8805:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /run
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 64m
+    cpus: 0.5
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+  # Team deathmatch server (scripts/fps/net.gd): 12 fighters, bots fill the empty places.
+  game:
+    build: ./server
+    image: fronte-berico-server:latest
+    container_name: fronte-berico-game
+    restart: unless-stopped
+    network_mode: "service:web"
+    depends_on:
+      - web
+    environment:
+      PORT: "8090"
+      TIME: giorno
+      SKILL: "0.55"
+      SEED: "7"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /home/game:uid=10001,gid=10001,mode=0700
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1536m
+    cpus: 2.0
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

@@ -1,0 +1,1852 @@
+{
+ "props": {
+  "barrier_concrete": {
+   "file": "res://assets/world/props/barrier_concrete.glb",
+   "size_xyz": [
+    1.98,
+    0.93,
+    0.61
+   ],
+   "aabb_min": [
+    -0.99,
+    0.0,
+    -0.305
+   ],
+   "aabb_max": [
+    0.99,
+    0.93,
+    0.305
+   ],
+   "height": 0.93,
+   "tris": 72,
+   "road": "front",
+   "kerb_offset": 0.0,
+   "nodes": [
+    {
+     "name": "barrier_concrete",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 72,
+     "materials": [
+      "Concrete",
+      "Rubber",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "bollard": {
+   "file": "res://assets/world/props/bollard.glb",
+   "size_xyz": [
+    0.2,
+    0.9,
+    0.2
+   ],
+   "aabb_min": [
+    -0.1,
+    0.0,
+    -0.1
+   ],
+   "aabb_max": [
+    0.1,
+    0.9,
+    0.1
+   ],
+   "height": 0.9,
+   "tris": 192,
+   "road": "front",
+   "kerb_offset": 0.3,
+   "nodes": [
+    {
+     "name": "bollard",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 192,
+     "materials": [
+      "Metal",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "bus_stop": {
+   "file": "res://assets/world/props/bus_stop.glb",
+   "size_xyz": [
+    4.43,
+    2.89,
+    1.75
+   ],
+   "aabb_min": [
+    -2.53,
+    0.0,
+    -0.85
+   ],
+   "aabb_max": [
+    1.9,
+    2.89,
+    0.9
+   ],
+   "height": 2.89,
+   "tris": 470,
+   "road": "front",
+   "kerb_offset": 0.6,
+   "nodes": [
+    {
+     "name": "bus_stop",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 470,
+     "materials": [
+      "Paint",
+      "Emissive",
+      "Glass",
+      "Metal",
+      "Trim",
+      "SignPanel",
+      "Concrete"
+     ]
+    },
+    {
+     "name": "light",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      2.5,
+      0.65
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "sign_lightbox",
+     "kind": "empty",
+     "pos": [
+      1.835,
+      1.225,
+      -0.08
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.02,
+      "h": 1.83,
+      "double_sided": 1
+     }
+    },
+    {
+     "name": "sign_disc",
+     "kind": "empty",
+     "pos": [
+      -2.375,
+      2.6,
+      0.6
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 0.54,
+      "h": 0.54,
+      "double_sided": 1
+     }
+    }
+   ]
+  },
+  "cone": {
+   "file": "res://assets/world/props/cone.glb",
+   "size_xyz": [
+    0.38,
+    0.7,
+    0.38
+   ],
+   "aabb_min": [
+    -0.19,
+    0.0,
+    -0.19
+   ],
+   "aabb_max": [
+    0.19,
+    0.7,
+    0.19
+   ],
+   "height": 0.7,
+   "tris": 222,
+   "road": "any",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "cone",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 222,
+     "materials": [
+      "Plastic",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "construction_barrier": {
+   "file": "res://assets/world/props/construction_barrier.glb",
+   "size_xyz": [
+    1.6,
+    1.14,
+    0.76
+   ],
+   "aabb_min": [
+    -0.8,
+    0.0,
+    -0.38
+   ],
+   "aabb_max": [
+    0.8,
+    1.14,
+    0.38
+   ],
+   "height": 1.14,
+   "tris": 364,
+   "road": "front",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "construction_barrier",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 364,
+     "materials": [
+      "Metal",
+      "Rubber",
+      "Paint",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "lamp",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      1.07,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "container_20": {
+   "file": "res://assets/world/props/container_20.glb",
+   "size_xyz": [
+    6.122,
+    2.597,
+    2.446
+   ],
+   "aabb_min": [
+    -3.033,
+    -0.002,
+    -1.223
+   ],
+   "aabb_max": [
+    3.089,
+    2.595,
+    1.223
+   ],
+   "height": 2.595,
+   "tris": 1068,
+   "road": "any",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "container_20",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1068,
+     "materials": [
+      "Paint",
+      "Trim",
+      "Metal"
+     ]
+    }
+   ]
+  },
+  "container_40": {
+   "file": "res://assets/world/props/container_40.glb",
+   "size_xyz": [
+    12.256,
+    2.597,
+    2.446
+   ],
+   "aabb_min": [
+    -6.1,
+    -0.002,
+    -1.223
+   ],
+   "aabb_max": [
+    6.156,
+    2.595,
+    1.223
+   ],
+   "height": 2.595,
+   "tris": 1420,
+   "road": "any",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "container_40",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1420,
+     "materials": [
+      "Paint",
+      "Trim",
+      "Metal"
+     ]
+    }
+   ]
+  },
+  "gantry": {
+   "file": "res://assets/world/props/gantry.glb",
+   "size_xyz": [
+    19.8,
+    7.95,
+    2.9
+   ],
+   "aabb_min": [
+    -9.9,
+    0.0,
+    -0.9
+   ],
+   "aabb_max": [
+    9.9,
+    7.95,
+    2.0
+   ],
+   "height": 7.95,
+   "tris": 1388,
+   "road": "spans",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "gantry",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1388,
+     "materials": [
+      "Concrete",
+      "Paint",
+      "Metal",
+      "Trim",
+      "SignPanel",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "sign_0",
+     "kind": "empty",
+     "pos": [
+      -5.4,
+      6.5,
+      1.024
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 4.6,
+      "h": 2.5
+     }
+    },
+    {
+     "name": "sign_1",
+     "kind": "empty",
+     "pos": [
+      0.2,
+      6.5,
+      1.024
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 5.4,
+      "h": 2.5
+     }
+    },
+    {
+     "name": "sign_2",
+     "kind": "empty",
+     "pos": [
+      5.6,
+      6.5,
+      1.024
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 3.8,
+      "h": 2.5
+     }
+    },
+    {
+     "name": "light_sign_0",
+     "kind": "empty",
+     "pos": [
+      -6.55,
+      5.1,
+      1.87
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "light_sign_1",
+     "kind": "empty",
+     "pos": [
+      -4.25,
+      5.1,
+      1.87
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "light_sign_2",
+     "kind": "empty",
+     "pos": [
+      -1.15,
+      5.1,
+      1.87
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "light_sign_3",
+     "kind": "empty",
+     "pos": [
+      1.55,
+      5.1,
+      1.87
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "light_sign_4",
+     "kind": "empty",
+     "pos": [
+      5.6,
+      5.1,
+      1.87
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "guardpipe_4m": {
+   "file": "res://assets/world/props/guardpipe_4m.glb",
+   "size_xyz": [
+    4.0,
+    0.955,
+    0.118
+   ],
+   "aabb_min": [
+    -2.0,
+    0.0,
+    -0.0428
+   ],
+   "aabb_max": [
+    2.0,
+    0.955,
+    0.075
+   ],
+   "height": 0.955,
+   "tris": 240,
+   "road": "front",
+   "kerb_offset": 0.3,
+   "nodes": [
+    {
+     "name": "guardpipe_4m",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 240,
+     "materials": [
+      "Paint"
+     ]
+    }
+   ]
+  },
+  "guardrail_2m": {
+   "file": "res://assets/world/props/guardrail_2m.glb",
+   "size_xyz": [
+    2.0,
+    0.85,
+    0.282
+   ],
+   "aabb_min": [
+    -1.0,
+    0.0,
+    -0.0666
+   ],
+   "aabb_max": [
+    1.0,
+    0.85,
+    0.215
+   ],
+   "height": 0.85,
+   "tris": 192,
+   "road": "front",
+   "kerb_offset": 0.3,
+   "nodes": [
+    {
+     "name": "guardrail_2m",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 192,
+     "materials": [
+      "Paint",
+      "Metal",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "guardrail_4m": {
+   "file": "res://assets/world/props/guardrail_4m.glb",
+   "size_xyz": [
+    4.0,
+    0.85,
+    0.282
+   ],
+   "aabb_min": [
+    -2.0,
+    0.0,
+    -0.0666
+   ],
+   "aabb_max": [
+    2.0,
+    0.85,
+    0.215
+   ],
+   "height": 0.85,
+   "tris": 324,
+   "road": "front",
+   "kerb_offset": 0.3,
+   "nodes": [
+    {
+     "name": "guardrail_4m",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 324,
+     "materials": [
+      "Paint",
+      "Metal",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "harbor_crane": {
+   "file": "res://assets/world/props/harbor_crane.glb",
+   "size_xyz": [
+    24.4,
+    79.0,
+    97.35
+   ],
+   "aabb_min": [
+    -12.2,
+    -0.0,
+    -31.25
+   ],
+   "aabb_max": [
+    12.2,
+    79.0,
+    66.1
+   ],
+   "height": 79.0,
+   "tris": 1416,
+   "road": "water_front",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "harbor_crane",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1416,
+     "materials": [
+      "Paint",
+      "Metal",
+      "FacadeAlt",
+      "Glass",
+      "LightRed",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "light_red_apex",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      78.8,
+      12.25
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "light_red_tip_L",
+     "kind": "empty",
+     "pos": [
+      9.8,
+      45.7,
+      65.85
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "light_red_tip_R",
+     "kind": "empty",
+     "pos": [
+      -9.8,
+      45.7,
+      65.85
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "light_red_mh_L",
+     "kind": "empty",
+     "pos": [
+      8.7,
+      50.6,
+      -30.45
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "light_red_mh_R",
+     "kind": "empty",
+     "pos": [
+      -8.7,
+      50.6,
+      -30.45
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "light_white_0",
+     "kind": "empty",
+     "pos": [
+      -7.8,
+      40.58,
+      55.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_1",
+     "kind": "empty",
+     "pos": [
+      7.8,
+      40.58,
+      55.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_2",
+     "kind": "empty",
+     "pos": [
+      -7.8,
+      40.58,
+      40.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_3",
+     "kind": "empty",
+     "pos": [
+      7.8,
+      40.58,
+      40.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_4",
+     "kind": "empty",
+     "pos": [
+      -7.8,
+      40.58,
+      23.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_5",
+     "kind": "empty",
+     "pos": [
+      7.8,
+      40.58,
+      23.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_6",
+     "kind": "empty",
+     "pos": [
+      -7.8,
+      40.58,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_7",
+     "kind": "empty",
+     "pos": [
+      7.8,
+      40.58,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_8",
+     "kind": "empty",
+     "pos": [
+      -7.8,
+      40.58,
+      -15.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_white_9",
+     "kind": "empty",
+     "pos": [
+      7.8,
+      40.58,
+      -15.25
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "lamp_double": {
+   "file": "res://assets/world/props/lamp_double.glb",
+   "size_xyz": [
+    0.44,
+    9.871,
+    6.24
+   ],
+   "aabb_min": [
+    -0.22,
+    0.0,
+    -3.1204
+   ],
+   "aabb_max": [
+    0.22,
+    9.8706,
+    3.1192
+   ],
+   "height": 9.871,
+   "tris": 764,
+   "road": "both",
+   "kerb_offset": 0.0,
+   "nodes": [
+    {
+     "name": "lamp_double",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 764,
+     "materials": [
+      "Paint",
+      "Metal",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "light_F",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.7464,
+      2.7598
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_B",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.6936,
+      -2.7586
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "lamp_single": {
+   "file": "res://assets/world/props/lamp_single.glb",
+   "size_xyz": [
+    0.44,
+    9.271,
+    3.339
+   ],
+   "aabb_min": [
+    -0.22,
+    0.0,
+    -0.22
+   ],
+   "aabb_max": [
+    0.22,
+    9.2706,
+    3.1192
+   ],
+   "height": 9.271,
+   "tris": 502,
+   "road": "front",
+   "kerb_offset": 0.6,
+   "nodes": [
+    {
+     "name": "lamp_single",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 502,
+     "materials": [
+      "Paint",
+      "Metal",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "light",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.1464,
+      2.7598
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "manhole": {
+   "file": "res://assets/world/props/manhole.glb",
+   "size_xyz": [
+    0.69,
+    0.012,
+    0.69
+   ],
+   "aabb_min": [
+    -0.345,
+    0.0,
+    -0.345
+   ],
+   "aabb_max": [
+    0.345,
+    0.012,
+    0.345
+   ],
+   "height": 0.012,
+   "tris": 70,
+   "road": "any",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "manhole",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 70,
+     "materials": [
+      "Metal"
+     ]
+    }
+   ]
+  },
+  "ped_bridge": {
+   "file": "res://assets/world/props/ped_bridge.glb",
+   "size_xyz": [
+    26.234,
+    6.95,
+    27.2
+   ],
+   "aabb_min": [
+    -13.1172,
+    0.0,
+    -13.6
+   ],
+   "aabb_max": [
+    13.1172,
+    6.95,
+    13.6
+   ],
+   "height": 6.95,
+   "tris": 3480,
+   "road": "spans",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "ped_bridge",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 3480,
+     "materials": [
+      "Paint",
+      "Concrete",
+      "Metal",
+      "Emissive",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "light_0",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.93,
+      6.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.93,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_2",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.93,
+      -6.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "sign_A",
+     "kind": "empty",
+     "pos": [
+      -1.563,
+      5.405,
+      -0.0
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 5.0,
+      "h": 0.55
+     }
+    },
+    {
+     "name": "sign_B",
+     "kind": "empty",
+     "pos": [
+      1.563,
+      5.405,
+      -0.0
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 5.0,
+      "h": 0.55
+     }
+    }
+   ]
+  },
+  "post_delineator": {
+   "file": "res://assets/world/props/post_delineator.glb",
+   "size_xyz": [
+    0.106,
+    1.06,
+    0.117
+   ],
+   "aabb_min": [
+    -0.053,
+    0.0,
+    -0.0585
+   ],
+   "aabb_max": [
+    0.053,
+    1.06,
+    0.0585
+   ],
+   "height": 1.06,
+   "tris": 180,
+   "road": "front",
+   "kerb_offset": 0.3,
+   "nodes": [
+    {
+     "name": "post_delineator",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 180,
+     "materials": [
+      "Paint",
+      "Trim",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "post_flex": {
+   "file": "res://assets/world/props/post_flex.glb",
+   "size_xyz": [
+    0.3,
+    0.8,
+    0.292
+   ],
+   "aabb_min": [
+    -0.15,
+    0.0,
+    -0.1462
+   ],
+   "aabb_max": [
+    0.15,
+    0.8,
+    0.1462
+   ],
+   "height": 0.8,
+   "tris": 194,
+   "road": "any",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "post_flex",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 194,
+     "materials": [
+      "Rubber",
+      "Plastic",
+      "Reflector"
+     ]
+    }
+   ]
+  },
+  "sound_wall": {
+   "file": "res://assets/world/props/sound_wall.glb",
+   "size_xyz": [
+    4.1,
+    4.15,
+    0.57
+   ],
+   "aabb_min": [
+    -2.1,
+    0.0,
+    -0.25
+   ],
+   "aabb_max": [
+    2.0,
+    4.15,
+    0.32
+   ],
+   "height": 4.15,
+   "tris": 256,
+   "road": "front",
+   "kerb_offset": 0.0,
+   "nodes": [
+    {
+     "name": "sound_wall",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 256,
+     "materials": [
+      "Concrete",
+      "Metal",
+      "Paint",
+      "Glass"
+     ]
+    }
+   ]
+  },
+  "traffic_signal": {
+   "file": "res://assets/world/props/traffic_signal.glb",
+   "size_xyz": [
+    0.57,
+    7.07,
+    6.6
+   ],
+   "aabb_min": [
+    -0.37,
+    0.0,
+    -0.2
+   ],
+   "aabb_max": [
+    0.2,
+    7.07,
+    6.4
+   ],
+   "height": 7.07,
+   "tris": 1040,
+   "road": "front",
+   "kerb_offset": 0.5,
+   "nodes": [
+    {
+     "name": "traffic_signal",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1040,
+     "materials": [
+      "Paint",
+      "Metal",
+      "Trim",
+      "LampGreen",
+      "LampYellow",
+      "LampRed",
+      "PedRed",
+      "PedGreen",
+      "Plastic"
+     ]
+    },
+    {
+     "name": "lamp_green",
+     "kind": "empty",
+     "pos": [
+      -0.165,
+      5.45,
+      4.4
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "lamp_yellow",
+     "kind": "empty",
+     "pos": [
+      -0.165,
+      5.45,
+      4.8
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "lamp_red",
+     "kind": "empty",
+     "pos": [
+      -0.165,
+      5.45,
+      5.2
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "ped_red",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      2.92,
+      0.402
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "ped_green",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      2.58,
+      0.402
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "tree_planter": {
+   "file": "res://assets/world/props/tree_planter.glb",
+   "size_xyz": [
+    5.341,
+    7.13,
+    5.664
+   ],
+   "aabb_min": [
+    -2.5419,
+    0.0,
+    -2.6102
+   ],
+   "aabb_max": [
+    2.7986,
+    7.1304,
+    3.0534
+   ],
+   "height": 7.13,
+   "tris": 1582,
+   "road": "front",
+   "kerb_offset": 0.8,
+   "nodes": [
+    {
+     "name": "tree_planter",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1582,
+     "materials": [
+      "Concrete",
+      "Soil",
+      "Metal",
+      "Bark",
+      "Foliage"
+     ]
+    }
+   ]
+  },
+  "utility_pole": {
+   "file": "res://assets/world/props/utility_pole.glb",
+   "size_xyz": [
+    0.727,
+    12.65,
+    2.0
+   ],
+   "aabb_min": [
+    -0.3472,
+    0.0,
+    -1.0
+   ],
+   "aabb_max": [
+    0.38,
+    12.65,
+    1.0
+   ],
+   "height": 12.65,
+   "tris": 1616,
+   "road": "front",
+   "kerb_offset": 0.4,
+   "nodes": [
+    {
+     "name": "utility_pole",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1616,
+     "materials": [
+      "Concrete",
+      "Plastic",
+      "Rubber",
+      "Metal",
+      "Reflector",
+      "Paint"
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_0",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_1",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      0.38
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_2",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      -0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_0",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_1",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      0.38
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_2",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      -0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_0",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.78,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.48,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_2",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.18,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_tel_0",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      6.97,
+      -0.33
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "utility_pole_transformer": {
+   "file": "res://assets/world/props/utility_pole_transformer.glb",
+   "size_xyz": [
+    1.23,
+    12.65,
+    2.0
+   ],
+   "aabb_min": [
+    -0.85,
+    0.0,
+    -1.0
+   ],
+   "aabb_max": [
+    0.38,
+    12.65,
+    1.0
+   ],
+   "height": 12.65,
+   "tris": 2932,
+   "road": "front",
+   "kerb_offset": 0.4,
+   "nodes": [
+    {
+     "name": "utility_pole_transformer",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 2932,
+     "materials": [
+      "Concrete",
+      "Plastic",
+      "Rubber",
+      "Metal",
+      "Reflector",
+      "Paint"
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_0",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_1",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      0.38
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv0_2",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      12.1,
+      -0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_0",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_1",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      0.38
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_hv1_2",
+     "kind": "empty",
+     "pos": [
+      0.21,
+      11.3,
+      -0.88
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_0",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.78,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.48,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_lv_2",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      9.18,
+      0.52
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "wire_anchor_tel_0",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      6.97,
+      -0.33
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "vending_machine": {
+   "file": "res://assets/world/props/vending_machine.glb",
+   "size_xyz": [
+    1.006,
+    1.83,
+    0.77
+   ],
+   "aabb_min": [
+    -0.503,
+    0.0,
+    -0.36
+   ],
+   "aabb_max": [
+    0.503,
+    1.83,
+    0.41
+   ],
+   "height": 1.83,
+   "tris": 1302,
+   "road": "front",
+   "kerb_offset": null,
+   "nodes": [
+    {
+     "name": "vending_machine",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1302,
+     "materials": [
+      "Paint",
+      "Trim",
+      "SignPanel",
+      "Emissive",
+      "ProductC",
+      "ProductA",
+      "ProductB",
+      "Glass",
+      "Metal"
+     ]
+    },
+    {
+     "name": "light",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      1.25,
+      0.41
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ]
+    }
+   ]
+  }
+ }
+}

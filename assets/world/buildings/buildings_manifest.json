@@ -1,0 +1,4053 @@
+{
+ "buildings": {
+  "dept_store": {
+   "kind": "avenue",
+   "footprint_w": 48,
+   "footprint_d": 36,
+   "height": 42.2,
+   "bounds_min": [
+    -24.6,
+    0.0,
+    -18.61
+   ],
+   "bounds_max": [
+    24.6,
+    42.2,
+    21.5
+   ],
+   "desc": "Department store: blank pilastered facade, huge sign panels, glazed corner atrium, crown sign",
+   "file": "res://assets/world/buildings/dept_store.glb",
+   "tris_lod0": 1343,
+   "tris_lod1": 155,
+   "nodes": [
+    {
+     "name": "dept_store",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1343,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Roof",
+      "Emissive",
+      "SignPanel",
+      "Metal"
+     ],
+     "extras": {
+      "kind": "avenue",
+      "footprint_w": 48,
+      "footprint_d": 36,
+      "height": 42.2,
+      "desc": "Department store: blank pilastered facade, huge sign panels, glazed corner atrium, crown sign"
+     }
+    },
+    {
+     "name": "dept_store_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 155,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "sign_banner",
+     "kind": "empty",
+     "pos": [
+      -21.0,
+      21.5,
+      19.42
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 3.6,
+      "h": 27.0
+     }
+    },
+    {
+     "name": "sign_band_front",
+     "kind": "empty",
+     "pos": [
+      -2.0,
+      29.0,
+      18.61
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 28.0,
+      "h": 4.799999999999997
+     }
+    },
+    {
+     "name": "sign_band_side",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      29.0,
+      -18.61
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "extras": {
+      "w": 40.0,
+      "h": 4.799999999999997
+     }
+    },
+    {
+     "name": "sign_crown",
+     "kind": "empty",
+     "pos": [
+      18.0,
+      39.7,
+      15.0
+     ],
+     "fwd": [
+      0.7071,
+      -0.0,
+      0.7071
+     ],
+     "extras": {
+      "w": 12.0,
+      "h": 5.0
+     }
+    },
+    {
+     "name": "light_red_0",
+     "kind": "empty",
+     "pos": [
+      -23.5,
+      37.4,
+      17.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_1",
+     "kind": "empty",
+     "pos": [
+      -23.5,
+      37.4,
+      -17.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_2",
+     "kind": "empty",
+     "pos": [
+      23.5,
+      37.4,
+      -17.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      -14.0,
+      36.0,
+      8.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "harbor_shed": {
+   "kind": "harbor",
+   "footprint_w": 36,
+   "footprint_d": 24,
+   "height": 9.6,
+   "bounds_min": [
+    -18.3,
+    0.0,
+    -12.0
+   ],
+   "bounds_max": [
+    18.3,
+    9.6,
+    12.8
+   ],
+   "desc": "Sawtooth-roof harbor shed with north-light glazing and a big sliding door",
+   "file": "res://assets/world/buildings/harbor_shed.glb",
+   "tris_lod0": 152,
+   "tris_lod1": 70,
+   "nodes": [
+    {
+     "name": "harbor_shed",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 152,
+     "materials": [
+      "Roof",
+      "Trim",
+      "WindowGlass",
+      "Cladding",
+      "Shutter",
+      "Metal",
+      "Emissive"
+     ],
+     "extras": {
+      "kind": "harbor",
+      "footprint_w": 36,
+      "footprint_d": 24,
+      "height": 9.6,
+      "desc": "Sawtooth-roof harbor shed with north-light glazing and a big sliding door"
+     }
+    },
+    {
+     "name": "harbor_shed_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 70,
+     "materials": [
+      "Roof",
+      "Trim",
+      "WindowGlass",
+      "Cladding",
+      "Shutter",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "lamp_door",
+     "kind": "empty",
+     "pos": [
+      -1.0,
+      6.6,
+      12.4
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_number",
+     "kind": "empty",
+     "pos": [
+      -12.0,
+      6.0,
+      12.05
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 3.0,
+      "h": 1.4
+     }
+    }
+   ]
+  },
+  "mansion": {
+   "kind": "street",
+   "footprint_w": 32,
+   "footprint_d": 11,
+   "height": 36.28,
+   "bounds_min": [
+    -16.02,
+    0.0,
+    -9.81
+   ],
+   "bounds_max": [
+    16.02,
+    36.28,
+    7.01
+   ],
+   "desc": "10-storey residential mansion block: balconies with frosted parapets, AC units, open corridors at the back",
+   "footprint_note": "balconies add 1.5 m on the front, the open corridor + core 4.3 m at the back",
+   "file": "res://assets/world/buildings/mansion.glb",
+   "tris_lod0": 5070,
+   "tris_lod1": 606,
+   "nodes": [
+    {
+     "name": "mansion",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 5070,
+     "materials": [
+      "FacadeAlt",
+      "Shutter",
+      "Metal",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Emissive",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 32,
+      "footprint_d": 11,
+      "height": 36.28,
+      "desc": "10-storey residential mansion block: balconies with frosted parapets, AC units, open corridors at the back",
+      "footprint_note": "balconies add 1.5 m on the front, the open corridor + core 4.3 m at the back"
+     }
+    },
+    {
+     "name": "mansion_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 606,
+     "materials": [
+      "FacadeAlt",
+      "Shutter",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof"
+     ]
+    },
+    {
+     "name": "lamp_entrance",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.3,
+      5.9
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      6.0,
+      33.1,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "mansion_low": {
+   "kind": "street",
+   "footprint_w": 25.6,
+   "footprint_d": 11,
+   "height": 24.48,
+   "bounds_min": [
+    -12.82,
+    0.0,
+    -9.81
+   ],
+   "bounds_max": [
+    12.82,
+    24.48,
+    7.01
+   ],
+   "desc": "Mansion block, 6 storeys, 4 units wide",
+   "footprint_note": "balconies add 1.5 m on the front, the open corridor + core 4.3 m at the back",
+   "file": "res://assets/world/buildings/mansion_low.glb",
+   "tris_lod0": 2796,
+   "tris_lod1": 394,
+   "nodes": [
+    {
+     "name": "mansion_low",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 2796,
+     "materials": [
+      "FacadeAlt",
+      "Shutter",
+      "Metal",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Emissive",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 25.6,
+      "footprint_d": 11,
+      "height": 24.48,
+      "desc": "Mansion block, 6 storeys, 4 units wide",
+      "footprint_note": "balconies add 1.5 m on the front, the open corridor + core 4.3 m at the back"
+     }
+    },
+    {
+     "name": "mansion_low_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 394,
+     "materials": [
+      "FacadeAlt",
+      "Shutter",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof"
+     ]
+    },
+    {
+     "name": "lamp_entrance",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.3,
+      5.9
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      6.0,
+      21.3,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "midrise": {
+   "kind": "street",
+   "footprint_w": 14,
+   "footprint_d": 18,
+   "height": 31.48,
+   "bounds_min": [
+    -7.1,
+    0.0,
+    -9.1
+   ],
+   "bounds_max": [
+    7.1,
+    31.48,
+    10.6
+   ],
+   "desc": "8-storey multi-tenant building: tenant sign band under every floor, projecting vertical sign",
+   "file": "res://assets/world/buildings/midrise.glb",
+   "tris_lod0": 1586,
+   "tris_lod1": 176,
+   "nodes": [
+    {
+     "name": "midrise",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1586,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "SignPanel",
+      "Metal",
+      "Concrete",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 14,
+      "footprint_d": 18,
+      "height": 31.48,
+      "desc": "8-storey multi-tenant building: tenant sign band under every floor, projecting vertical sign"
+     }
+    },
+    {
+     "name": "midrise_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 176,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "SignPanel",
+      "Concrete",
+      "Trim",
+      "Roof"
+     ]
+    },
+    {
+     "name": "sign_floor2",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      5.1,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor3",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      8.5,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor4",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      11.9,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor5",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      15.3,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor6",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      18.7,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor7",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      22.1,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor8",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      25.5,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_vert_R",
+     "kind": "empty",
+     "pos": [
+      5.598,
+      16.3,
+      9.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.4,
+      "h": 22.4
+     }
+    },
+    {
+     "name": "sign_vert_L",
+     "kind": "empty",
+     "pos": [
+      6.202,
+      16.3,
+      9.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.4,
+      "h": 22.4
+     }
+    },
+    {
+     "name": "sign_shop",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.0,
+      9.31
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 13.6,
+      "h": 0.9
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      -2.0,
+      28.3,
+      4.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "midrise_tall": {
+   "kind": "avenue",
+   "footprint_w": 14,
+   "footprint_d": 18,
+   "height": 41.68,
+   "bounds_min": [
+    -7.1,
+    0.0,
+    -9.1
+   ],
+   "bounds_max": [
+    7.1,
+    41.68,
+    10.6
+   ],
+   "desc": "Multi-tenant building, 11 storeys",
+   "file": "res://assets/world/buildings/midrise_tall.glb",
+   "tris_lod0": 2138,
+   "tris_lod1": 230,
+   "nodes": [
+    {
+     "name": "midrise_tall",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 2138,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "SignPanel",
+      "Metal",
+      "Concrete",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "avenue",
+      "footprint_w": 14,
+      "footprint_d": 18,
+      "height": 41.68,
+      "desc": "Multi-tenant building, 11 storeys"
+     }
+    },
+    {
+     "name": "midrise_tall_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 230,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "SignPanel",
+      "Concrete",
+      "Trim",
+      "Roof"
+     ]
+    },
+    {
+     "name": "sign_floor2",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      5.1,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor3",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      8.5,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor4",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      11.9,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor5",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      15.3,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor6",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      18.7,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor7",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      22.1,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor8",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      25.5,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor9",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      28.9,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor10",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      32.3,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_floor11",
+     "kind": "empty",
+     "pos": [
+      -0.95,
+      35.7,
+      9.19
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.9,
+      "h": 0.84
+     }
+    },
+    {
+     "name": "sign_vert_R",
+     "kind": "empty",
+     "pos": [
+      5.598,
+      21.4,
+      9.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.4,
+      "h": 32.6
+     }
+    },
+    {
+     "name": "sign_vert_L",
+     "kind": "empty",
+     "pos": [
+      6.202,
+      21.4,
+      9.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.4,
+      "h": 32.6
+     }
+    },
+    {
+     "name": "sign_shop",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.0,
+      9.31
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 13.6,
+      "h": 0.9
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      -2.0,
+      38.5,
+      4.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "office70s": {
+   "kind": "street",
+   "footprint_w": 28,
+   "footprint_d": 20,
+   "height": 41.18,
+   "bounds_min": [
+    -14.22,
+    0.0,
+    -10.22
+   ],
+   "bounds_max": [
+    14.22,
+    41.179,
+    10.22
+   ],
+   "desc": "1970s concrete office: ribbon windows between deep spandrels, pilotis, rooftop sign frame",
+   "file": "res://assets/world/buildings/office70s.glb",
+   "tris_lod0": 3804,
+   "tris_lod1": 240,
+   "nodes": [
+    {
+     "name": "office70s",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 3804,
+     "materials": [
+      "Concrete",
+      "ShopGlass",
+      "Trim",
+      "Shutter",
+      "Metal",
+      "Emissive",
+      "Facade",
+      "WindowGlass",
+      "Roof",
+      "SignPanel"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 28,
+      "footprint_d": 20,
+      "height": 41.18,
+      "desc": "1970s concrete office: ribbon windows between deep spandrels, pilotis, rooftop sign frame"
+     }
+    },
+    {
+     "name": "office70s_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 240,
+     "materials": [
+      "Concrete",
+      "ShopGlass",
+      "Shutter",
+      "Facade",
+      "WindowGlass",
+      "Trim",
+      "Roof",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "lamp_soffit_0",
+     "kind": "empty",
+     "pos": [
+      -10.8,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_1",
+     "kind": "empty",
+     "pos": [
+      -5.4,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_2",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_3",
+     "kind": "empty",
+     "pos": [
+      5.4,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_4",
+     "kind": "empty",
+     "pos": [
+      10.8,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_sign_0",
+     "kind": "empty",
+     "pos": [
+      -5.25,
+      41.1,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_1",
+     "kind": "empty",
+     "pos": [
+      -1.75,
+      41.1,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_2",
+     "kind": "empty",
+     "pos": [
+      1.75,
+      41.1,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_3",
+     "kind": "empty",
+     "pos": [
+      5.25,
+      41.1,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "sign_roof",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      38.55,
+      7.01
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 13.8,
+      "h": 4.3
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      -8.0,
+      33.8,
+      2.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "office70s_low": {
+   "kind": "street",
+   "footprint_w": 28,
+   "footprint_d": 20,
+   "height": 30.38,
+   "bounds_min": [
+    -14.22,
+    0.0,
+    -10.22
+   ],
+   "bounds_max": [
+    14.22,
+    30.379,
+    10.22
+   ],
+   "desc": "1970s concrete office, 5 storeys",
+   "file": "res://assets/world/buildings/office70s_low.glb",
+   "tris_lod0": 2664,
+   "tris_lod1": 216,
+   "nodes": [
+    {
+     "name": "office70s_low",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 2664,
+     "materials": [
+      "Concrete",
+      "ShopGlass",
+      "Trim",
+      "Shutter",
+      "Metal",
+      "Emissive",
+      "Facade",
+      "WindowGlass",
+      "Roof",
+      "SignPanel"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 28,
+      "footprint_d": 20,
+      "height": 30.38,
+      "desc": "1970s concrete office, 5 storeys"
+     }
+    },
+    {
+     "name": "office70s_low_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 216,
+     "materials": [
+      "Concrete",
+      "ShopGlass",
+      "Shutter",
+      "Facade",
+      "WindowGlass",
+      "Trim",
+      "Roof",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "lamp_soffit_0",
+     "kind": "empty",
+     "pos": [
+      -10.8,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_1",
+     "kind": "empty",
+     "pos": [
+      -5.4,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_2",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_3",
+     "kind": "empty",
+     "pos": [
+      5.4,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_soffit_4",
+     "kind": "empty",
+     "pos": [
+      10.8,
+      3.85,
+      8.7
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_sign_0",
+     "kind": "empty",
+     "pos": [
+      -5.25,
+      30.3,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_1",
+     "kind": "empty",
+     "pos": [
+      -1.75,
+      30.3,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_2",
+     "kind": "empty",
+     "pos": [
+      1.75,
+      30.3,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "lamp_sign_3",
+     "kind": "empty",
+     "pos": [
+      5.25,
+      30.3,
+      7.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ]
+    },
+    {
+     "name": "sign_roof",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      27.75,
+      7.01
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 13.8,
+      "h": 4.3
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      -8.0,
+      23.0,
+      2.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "parking": {
+   "kind": "street",
+   "footprint_w": 30,
+   "footprint_d": 46,
+   "height": 18.0,
+   "bounds_min": [
+    -18.51,
+    -0.3,
+    -23.08
+   ],
+   "bounds_max": [
+    15.08,
+    18.0,
+    25.11
+   ],
+   "desc": "4-deck open parking structure with ramp lane, cable rails, strip lights, vertical sign",
+   "footprint_note": "stair tower adds 3.5 m on the left (-X); the vertical sign sticks 2.1 m out on the front",
+   "file": "res://assets/world/buildings/parking.glb",
+   "tris_lod0": 1793,
+   "tris_lod1": 838,
+   "nodes": [
+    {
+     "name": "parking",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1793,
+     "materials": [
+      "Concrete",
+      "Emissive",
+      "Metal",
+      "Facade",
+      "Trim",
+      "WindowGlass",
+      "Reflector",
+      "SignPanel"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 30,
+      "footprint_d": 46,
+      "height": 18.0,
+      "desc": "4-deck open parking structure with ramp lane, cable rails, strip lights, vertical sign",
+      "footprint_note": "stair tower adds 3.5 m on the left (-X); the vertical sign sticks 2.1 m out on the front"
+     }
+    },
+    {
+     "name": "parking_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 838,
+     "materials": [
+      "Concrete",
+      "Emissive",
+      "Trim",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "lamp_roof_0",
+     "kind": "empty",
+     "pos": [
+      -9.0,
+      17.75,
+      15.0
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_roof_1",
+     "kind": "empty",
+     "pos": [
+      -9.0,
+      17.75,
+      -15.0
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_roof_2",
+     "kind": "empty",
+     "pos": [
+      4.0,
+      17.75,
+      -0.0
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_vert_R",
+     "kind": "empty",
+     "pos": [
+      13.648,
+      9.5,
+      24.45
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 12.0
+     }
+    },
+    {
+     "name": "sign_vert_L",
+     "kind": "empty",
+     "pos": [
+      14.352,
+      9.5,
+      24.45
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 12.0
+     }
+    },
+    {
+     "name": "sign_vert_front",
+     "kind": "empty",
+     "pos": [
+      14.0,
+      9.5,
+      25.11
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 0.68,
+      "h": 12.0
+     }
+    },
+    {
+     "name": "entrance",
+     "kind": "empty",
+     "pos": [
+      -9.0,
+      0.0,
+      23.0
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "pencil": {
+   "kind": "street",
+   "footprint_w": 7.2,
+   "footprint_d": 16,
+   "height": 32.58,
+   "bounds_min": [
+    -3.6,
+    -0.049,
+    -8.0
+   ],
+   "bounds_max": [
+    4.925,
+    32.58,
+    9.55
+   ],
+   "desc": "Slim 9-storey mixed-use 'pencil' building with stacked vertical sign boxes and exterior steel stair",
+   "footprint_note": "exterior stair adds 1.3 m on +X (Godot +X) near the back",
+   "file": "res://assets/world/buildings/pencil.glb",
+   "tris_lod0": 1708,
+   "tris_lod1": 118,
+   "nodes": [
+    {
+     "name": "pencil",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1708,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Roof",
+      "Awning",
+      "SignPanel",
+      "Metal"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 7.2,
+      "footprint_d": 16,
+      "height": 32.58,
+      "desc": "Slim 9-storey mixed-use 'pencil' building with stacked vertical sign boxes and exterior steel stair",
+      "footprint_note": "exterior stair adds 1.3 m on +X (Godot +X) near the back"
+     }
+    },
+    {
+     "name": "pencil_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 118,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "sign_shop",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.75,
+      8.26
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 6.8,
+      "h": 0.8
+     }
+    },
+    {
+     "name": "sign_v0_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      5.975,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8500000000000005
+     }
+    },
+    {
+     "name": "sign_v0_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      5.975,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8500000000000005
+     }
+    },
+    {
+     "name": "sign_v1_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      9.175,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v1_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      9.175,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v2_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      12.375,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v2_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      12.375,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v3_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      15.575,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v3_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      15.575,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v4_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      18.775,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v4_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      18.775,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v5_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      21.975,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v5_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      21.975,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v6_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      25.175,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "sign_v6_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      25.175,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.849999999999998
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      29.8,
+      4.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "pencil_short": {
+   "kind": "street",
+   "footprint_w": 7.2,
+   "footprint_d": 16,
+   "height": 19.78,
+   "bounds_min": [
+    -3.6,
+    -0.049,
+    -8.0
+   ],
+   "bounds_max": [
+    4.925,
+    19.78,
+    9.55
+   ],
+   "desc": "Pencil building, 5 storeys",
+   "footprint_note": "exterior stair adds 1.3 m on +X (Godot +X) near the back",
+   "file": "res://assets/world/buildings/pencil_short.glb",
+   "tris_lod0": 960,
+   "tris_lod1": 78,
+   "nodes": [
+    {
+     "name": "pencil_short",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 960,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Roof",
+      "Awning",
+      "SignPanel",
+      "Metal"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 7.2,
+      "footprint_d": 16,
+      "height": 19.78,
+      "desc": "Pencil building, 5 storeys",
+      "footprint_note": "exterior stair adds 1.3 m on +X (Godot +X) near the back"
+     }
+    },
+    {
+     "name": "pencil_short_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 78,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof",
+      "SignPanel"
+     ]
+    },
+    {
+     "name": "sign_shop",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.75,
+      8.26
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 6.8,
+      "h": 0.8
+     }
+    },
+    {
+     "name": "sign_v0_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      5.975,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8500000000000005
+     }
+    },
+    {
+     "name": "sign_v0_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      5.975,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8500000000000005
+     }
+    },
+    {
+     "name": "sign_v1_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      9.175,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v1_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      9.175,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v2_R",
+     "kind": "empty",
+     "pos": [
+      -3.277,
+      12.375,
+      8.9
+     ],
+     "fwd": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "sign_v2_L",
+     "kind": "empty",
+     "pos": [
+      -2.823,
+      12.375,
+      8.9
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 1.3,
+      "h": 2.8499999999999996
+     }
+    },
+    {
+     "name": "roof_slot",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      17.0,
+      4.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "rooftop_kit": {
+   "file": "res://assets/world/buildings/rooftop_kit.glb",
+   "templates": {
+    "rt_water_tank": {
+     "tris": 90,
+     "size": [
+      2.4,
+      2.7,
+      2.0
+     ],
+     "desc": "FRP panel water tank on a steel stand, 2.4 x 1.8 x 2.7 m",
+     "empties": []
+    },
+    "rt_ac_cluster": {
+     "tris": 196,
+     "size": [
+      6.0,
+      1.96,
+      1.86
+     ],
+     "desc": "Row of 3 top-discharge condensers on a steel base, 6.0 x 1.2 x 2.0 m",
+     "empties": []
+    },
+    "rt_cooling_tower": {
+     "tris": 248,
+     "size": [
+      3.2,
+      3.9,
+      3.2
+     ],
+     "desc": "Round cooling tower, diameter 3.2 m, 3.9 m tall",
+     "empties": []
+    },
+    "rt_antenna": {
+     "tris": 272,
+     "size": [
+      1.17,
+      10.26,
+      1.13
+     ],
+     "desc": "Lattice antenna mast 10 m with two dishes and a red light",
+     "empties": [
+      "rt_antenna__light_red"
+     ]
+    },
+    "rt_helipad": {
+     "tris": 266,
+     "size": [
+      20.4,
+      2.1,
+      20.4
+     ],
+     "desc": "Raised 18 x 18 m emergency helipad deck on 1.6 m legs (touchdown ring, H strips, edge net, 8 pad lights)",
+     "empties": [
+      "rt_helipad__light_pad_0",
+      "rt_helipad__light_pad_1",
+      "rt_helipad__light_pad_2",
+      "rt_helipad__light_pad_3",
+      "rt_helipad__light_pad_4",
+      "rt_helipad__light_pad_5",
+      "rt_helipad__light_pad_6",
+      "rt_helipad__light_pad_7"
+     ]
+    },
+    "rt_billboard": {
+     "tris": 324,
+     "size": [
+      12.05,
+      6.46,
+      3.45
+     ],
+     "desc": "Rooftop billboard frame 12 x 4 m blank SignPanel facing +Z (Godot), catwalk, 4 lamp arms; 6 m tall",
+     "empties": [
+      "rt_billboard__sign",
+      "rt_billboard__lamp_0",
+      "rt_billboard__lamp_1",
+      "rt_billboard__lamp_2",
+      "rt_billboard__lamp_3"
+     ]
+    },
+    "rt_penthouse": {
+     "tris": 48,
+     "size": [
+      6.3,
+      3.18,
+      4.75
+     ],
+     "desc": "Stair/elevator penthouse 6 x 4 x 3.2 m with a door facing +Z (Godot)",
+     "empties": [
+      "rt_penthouse__lamp"
+     ]
+    },
+    "rt_aviation_light": {
+     "tris": 38,
+     "size": [
+      0.2,
+      1.38,
+      0.2
+     ],
+     "desc": "Obstruction light on a 1.2 m post",
+     "empties": [
+      "rt_aviation_light__light_red"
+     ]
+    },
+    "rt_railing_4m": {
+     "tris": 40,
+     "size": [
+      4.05,
+      1.12,
+      0.05
+     ],
+     "desc": "Rooftop pipe railing segment, 4 m along X, 1.1 m",
+     "empties": []
+    }
+   },
+   "nodes": [
+    {
+     "name": "rt_water_tank",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 90,
+     "materials": [
+      "Metal",
+      "Facade",
+      "Concrete"
+     ],
+     "extras": {
+      "desc": "FRP panel water tank on a steel stand, 2.4 x 1.8 x 2.7 m"
+     }
+    },
+    {
+     "name": "rt_ac_cluster",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 196,
+     "materials": [
+      "Metal",
+      "Facade",
+      "Trim"
+     ],
+     "extras": {
+      "desc": "Row of 3 top-discharge condensers on a steel base, 6.0 x 1.2 x 2.0 m"
+     }
+    },
+    {
+     "name": "rt_cooling_tower",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 248,
+     "materials": [
+      "Concrete",
+      "Facade",
+      "Trim",
+      "Metal"
+     ],
+     "extras": {
+      "desc": "Round cooling tower, diameter 3.2 m, 3.9 m tall"
+     }
+    },
+    {
+     "name": "rt_antenna",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 272,
+     "materials": [
+      "Metal",
+      "Facade",
+      "LightRed"
+     ],
+     "extras": {
+      "desc": "Lattice antenna mast 10 m with two dishes and a red light"
+     }
+    },
+    {
+     "name": "rt_antenna__light_red",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      10.15,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_antenna"
+    },
+    {
+     "name": "rt_helipad",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 266,
+     "materials": [
+      "Metal",
+      "Concrete",
+      "Reflector",
+      "Emissive"
+     ],
+     "extras": {
+      "desc": "Raised 18 x 18 m emergency helipad deck on 1.6 m legs (touchdown ring, H strips, edge net, 8 pad lights)"
+     }
+    },
+    {
+     "name": "rt_helipad__light_pad_0",
+     "kind": "empty",
+     "pos": [
+      8.4,
+      2.05,
+      -3.4794
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_1",
+     "kind": "empty",
+     "pos": [
+      3.4794,
+      2.05,
+      -8.4
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_2",
+     "kind": "empty",
+     "pos": [
+      -3.4794,
+      2.05,
+      -8.4
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_3",
+     "kind": "empty",
+     "pos": [
+      -8.4,
+      2.05,
+      -3.4794
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_4",
+     "kind": "empty",
+     "pos": [
+      -8.4,
+      2.05,
+      3.4794
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_5",
+     "kind": "empty",
+     "pos": [
+      -3.4794,
+      2.05,
+      8.4
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_6",
+     "kind": "empty",
+     "pos": [
+      3.4794,
+      2.05,
+      8.4
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_helipad__light_pad_7",
+     "kind": "empty",
+     "pos": [
+      8.4,
+      2.05,
+      3.4794
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_helipad"
+    },
+    {
+     "name": "rt_billboard",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 324,
+     "materials": [
+      "Metal",
+      "Trim",
+      "SignPanel",
+      "Emissive"
+     ],
+     "extras": {
+      "desc": "Rooftop billboard frame 12 x 4 m blank SignPanel facing +Z (Godot), catwalk, 4 lamp arms; 6 m tall"
+     }
+    },
+    {
+     "name": "rt_billboard__sign",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.0,
+      0.01
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "parent": "rt_billboard",
+     "extras": {
+      "w": 11.8,
+      "h": 3.8
+     }
+    },
+    {
+     "name": "rt_billboard__lamp_0",
+     "kind": "empty",
+     "pos": [
+      -4.5,
+      6.3,
+      0.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ],
+     "parent": "rt_billboard"
+    },
+    {
+     "name": "rt_billboard__lamp_1",
+     "kind": "empty",
+     "pos": [
+      -1.5,
+      6.3,
+      0.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ],
+     "parent": "rt_billboard"
+    },
+    {
+     "name": "rt_billboard__lamp_2",
+     "kind": "empty",
+     "pos": [
+      1.5,
+      6.3,
+      0.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ],
+     "parent": "rt_billboard"
+    },
+    {
+     "name": "rt_billboard__lamp_3",
+     "kind": "empty",
+     "pos": [
+      4.5,
+      6.3,
+      0.9
+     ],
+     "fwd": [
+      -0.0,
+      -0.9285,
+      0.3714
+     ],
+     "parent": "rt_billboard"
+    },
+    {
+     "name": "rt_penthouse",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 48,
+     "materials": [
+      "Facade",
+      "Trim",
+      "Metal",
+      "Emissive"
+     ],
+     "extras": {
+      "desc": "Stair/elevator penthouse 6 x 4 x 3.2 m with a door facing +Z (Godot)"
+     }
+    },
+    {
+     "name": "rt_penthouse__lamp",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      2.5,
+      2.1
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "parent": "rt_penthouse"
+    },
+    {
+     "name": "rt_aviation_light",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 38,
+     "materials": [
+      "Metal",
+      "LightRed"
+     ],
+     "extras": {
+      "desc": "Obstruction light on a 1.2 m post"
+     }
+    },
+    {
+     "name": "rt_aviation_light__light_red",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      1.3,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "parent": "rt_aviation_light"
+    },
+    {
+     "name": "rt_railing_4m",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 40,
+     "materials": [
+      "Metal"
+     ],
+     "extras": {
+      "desc": "Rooftop pipe railing segment, 4 m along X, 1.1 m"
+     }
+    }
+   ]
+  },
+  "shops2": {
+   "kind": "street",
+   "footprint_w": 18,
+   "footprint_d": 10,
+   "height": 10.8,
+   "bounds_min": [
+    -9.3,
+    0.0,
+    -5.6
+   ],
+   "bounds_max": [
+    9.3,
+    10.8,
+    10.2
+   ],
+   "desc": "Row of three 2-storey shops: roll shutter, awnings, sign bands, tiled pitched roof",
+   "file": "res://assets/world/buildings/shops2.glb",
+   "tris_lod0": 976,
+   "tris_lod1": 66,
+   "nodes": [
+    {
+     "name": "shops2",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 976,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "SignPanel",
+      "Awning",
+      "Shutter",
+      "Metal",
+      "Facade",
+      "WindowGlass",
+      "RoofTile"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 18,
+      "footprint_d": 10,
+      "height": 10.8,
+      "desc": "Row of three 2-storey shops: roll shutter, awnings, sign bands, tiled pitched roof"
+     }
+    },
+    {
+     "name": "shops2_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 66,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "SignPanel",
+      "Awning",
+      "Shutter",
+      "Facade",
+      "WindowGlass",
+      "RoofTile",
+      "Trim"
+     ]
+    },
+    {
+     "name": "sign_shop0",
+     "kind": "empty",
+     "pos": [
+      -6.0,
+      3.15,
+      5.12
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 5.4,
+      "h": 0.7
+     }
+    },
+    {
+     "name": "lamp_shop0",
+     "kind": "empty",
+     "pos": [
+      -6.0,
+      2.6,
+      5.6
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_shop1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      3.15,
+      5.12
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 5.4,
+      "h": 0.7
+     }
+    },
+    {
+     "name": "sign_shop2",
+     "kind": "empty",
+     "pos": [
+      6.0,
+      3.15,
+      5.12
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 5.4,
+      "h": 0.7
+     }
+    },
+    {
+     "name": "lamp_shop2",
+     "kind": "empty",
+     "pos": [
+      6.0,
+      2.6,
+      5.6
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "shops3": {
+   "kind": "street",
+   "footprint_w": 10,
+   "footprint_d": 12,
+   "height": 12.1,
+   "bounds_min": [
+    -5.285,
+    0.0,
+    -6.0
+   ],
+   "bounds_max": [
+    6.151,
+    12.1,
+    7.151
+   ],
+   "desc": "3-storey corner shop: tiled eave, window grilles, 45-degree corner sign box",
+   "file": "res://assets/world/buildings/shops3.glb",
+   "tris_lod0": 1380,
+   "tris_lod1": 86,
+   "nodes": [
+    {
+     "name": "shops3",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1380,
+     "materials": [
+      "Trim",
+      "ShopGlass",
+      "Shutter",
+      "Metal",
+      "FacadeAlt",
+      "RoofTile",
+      "SignPanel",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "street",
+      "footprint_w": 10,
+      "footprint_d": 12,
+      "height": 12.1,
+      "desc": "3-storey corner shop: tiled eave, window grilles, 45-degree corner sign box"
+     }
+    },
+    {
+     "name": "shops3_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 86,
+     "materials": [
+      "Trim",
+      "ShopGlass",
+      "Shutter",
+      "FacadeAlt",
+      "SignPanel",
+      "Facade",
+      "WindowGlass",
+      "Concrete",
+      "Roof"
+     ]
+    },
+    {
+     "name": "lamp_eave_0",
+     "kind": "empty",
+     "pos": [
+      -3.5,
+      3.1,
+      6.5
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_eave_1",
+     "kind": "empty",
+     "pos": [
+      -1.1,
+      3.1,
+      6.5
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_eave_2",
+     "kind": "empty",
+     "pos": [
+      1.3,
+      3.1,
+      6.5
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_eave_3",
+     "kind": "empty",
+     "pos": [
+      3.7,
+      3.1,
+      6.5
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_shop_front",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.25,
+      6.05
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 8.8,
+      "h": 0.7
+     }
+    },
+    {
+     "name": "sign_shop_side",
+     "kind": "empty",
+     "pos": [
+      5.05,
+      4.25,
+      -0.0
+     ],
+     "fwd": [
+      1.0,
+      -0.0,
+      0.0
+     ],
+     "extras": {
+      "w": 10.8,
+      "h": 0.7
+     }
+    },
+    {
+     "name": "sign_corner_R",
+     "kind": "empty",
+     "pos": [
+      5.3732,
+      7.9,
+      6.7268
+     ],
+     "fwd": [
+      -0.7071,
+      -0.0,
+      0.7071
+     ],
+     "extras": {
+      "w": 1.2,
+      "h": 7.400000000000001
+     }
+    },
+    {
+     "name": "sign_corner_L",
+     "kind": "empty",
+     "pos": [
+      5.7268,
+      7.9,
+      6.3732
+     ],
+     "fwd": [
+      0.7071,
+      -0.0,
+      -0.7071
+     ],
+     "extras": {
+      "w": 1.2,
+      "h": 7.400000000000001
+     }
+    }
+   ]
+  },
+  "station": {
+   "kind": "avenue",
+   "footprint_w": 84,
+   "footprint_d": 15,
+   "height": 16.4,
+   "bounds_min": [
+    -42.0,
+    0.0,
+    -7.55
+   ],
+   "bounds_max": [
+    42.0,
+    16.4,
+    16.51
+   ],
+   "desc": "Elevated railway station: viaduct, two side platforms with canopies, catenary, concourse, street stair",
+   "footprint_note": "track axis along X (Godot X); the street stair housing sticks 9 m out on the front",
+   "deck_height": 9.2,
+   "platform_height": 10.3,
+   "file": "res://assets/world/buildings/station.glb",
+   "tris_lod0": 1662,
+   "tris_lod1": 418,
+   "nodes": [
+    {
+     "name": "station",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 1662,
+     "materials": [
+      "Concrete",
+      "Reflector",
+      "Metal",
+      "Emissive",
+      "Trim",
+      "SignPanel",
+      "Roof",
+      "Facade",
+      "ShopGlass",
+      "WindowGlass"
+     ],
+     "extras": {
+      "kind": "avenue",
+      "footprint_w": 84,
+      "footprint_d": 15,
+      "height": 16.4,
+      "desc": "Elevated railway station: viaduct, two side platforms with canopies, catenary, concourse, street stair",
+      "footprint_note": "track axis along X (Godot X); the street stair housing sticks 9 m out on the front",
+      "deck_height": 9.2,
+      "platform_height": 10.3
+     }
+    },
+    {
+     "name": "station_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 418,
+     "materials": [
+      "Concrete",
+      "Reflector",
+      "Roof",
+      "Metal",
+      "Trim",
+      "Facade",
+      "ShopGlass",
+      "SignPanel",
+      "WindowGlass"
+     ]
+    },
+    {
+     "name": "sign_platform_S0",
+     "kind": "empty",
+     "pos": [
+      -24.0,
+      12.82,
+      4.969
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_platform_S1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      12.82,
+      4.969
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_platform_S2",
+     "kind": "empty",
+     "pos": [
+      24.0,
+      12.82,
+      4.969
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_platform_N0",
+     "kind": "empty",
+     "pos": [
+      -24.0,
+      12.82,
+      -4.969
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_platform_N1",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      12.82,
+      -4.969
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_platform_N2",
+     "kind": "empty",
+     "pos": [
+      24.0,
+      12.82,
+      -4.969
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 1.5,
+      "h": 0.39
+     }
+    },
+    {
+     "name": "sign_concourse",
+     "kind": "empty",
+     "pos": [
+      22.0,
+      6.1,
+      7.4
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 14.0,
+      "h": 0.9
+     }
+    },
+    {
+     "name": "sign_entrance",
+     "kind": "empty",
+     "pos": [
+      8.75,
+      3.0,
+      16.51
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 4.5,
+      "h": 0.4
+     }
+    },
+    {
+     "name": "lamp_entrance",
+     "kind": "empty",
+     "pos": [
+      8.75,
+      3.2,
+      16.9
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "light_red_0",
+     "kind": "empty",
+     "pos": [
+      -41.0,
+      16.6,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_1",
+     "kind": "empty",
+     "pos": [
+      41.0,
+      16.6,
+      -0.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "tower_glass": {
+   "kind": "avenue",
+   "footprint_w": 38,
+   "footprint_d": 30,
+   "height": 136.3,
+   "bounds_min": [
+    -19.12,
+    0.0,
+    -15.12
+   ],
+   "bounds_max": [
+    19.12,
+    136.3,
+    19.5
+   ],
+   "desc": "Glass curtain-wall office tower, chamfered shafts with two setbacks, fin crown with LED bands, mast",
+   "file": "res://assets/world/buildings/tower_glass.glb",
+   "tris_lod0": 3298,
+   "tris_lod1": 564,
+   "nodes": [
+    {
+     "name": "tower_glass",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 3298,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "WindowGlass",
+      "Concrete",
+      "Roof",
+      "Emissive",
+      "Metal",
+      "SignPanel",
+      "Facade",
+      "LightRed"
+     ],
+     "extras": {
+      "kind": "avenue",
+      "footprint_w": 38,
+      "footprint_d": 30,
+      "height": 136.3,
+      "desc": "Glass curtain-wall office tower, chamfered shafts with two setbacks, fin crown with LED bands, mast"
+     }
+    },
+    {
+     "name": "tower_glass_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 564,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof",
+      "Facade",
+      "Emissive"
+     ]
+    },
+    {
+     "name": "lamp_entrance",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      5.1,
+      17.2
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_podium",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.0,
+      15.05
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 10.0,
+      "h": 1.4
+     }
+    },
+    {
+     "name": "light_red_mast",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      136.1,
+      -1.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_0",
+     "kind": "empty",
+     "pos": [
+      -8.5,
+      126.2,
+      7.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_1",
+     "kind": "empty",
+     "pos": [
+      11.0,
+      126.2,
+      4.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_2",
+     "kind": "empty",
+     "pos": [
+      8.5,
+      126.2,
+      -10.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_3",
+     "kind": "empty",
+     "pos": [
+      -11.0,
+      126.2,
+      -7.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot_podium_L",
+     "kind": "empty",
+     "pos": [
+      -15.0,
+      14.0,
+      10.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot_podium_R",
+     "kind": "empty",
+     "pos": [
+      15.0,
+      14.0,
+      10.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot_setback",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      82.0,
+      10.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "tower_hotel": {
+   "kind": "avenue",
+   "footprint_w": 34,
+   "footprint_d": 28,
+   "height": 103.5,
+   "bounds_min": [
+    -17.0,
+    0.0,
+    -14.0
+   ],
+   "bounds_max": [
+    17.0,
+    103.5,
+    20.0
+   ],
+   "desc": "Precast tower with recessed window strips, notched corners, glass crown and lit halo sign frame",
+   "file": "res://assets/world/buildings/tower_hotel.glb",
+   "tris_lod0": 6672,
+   "tris_lod1": 726,
+   "nodes": [
+    {
+     "name": "tower_hotel",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 6672,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "Trim",
+      "WindowGlass",
+      "Concrete",
+      "Roof",
+      "Emissive",
+      "Metal",
+      "SignPanel",
+      "Facade",
+      "LightRed"
+     ],
+     "extras": {
+      "kind": "avenue",
+      "footprint_w": 34,
+      "footprint_d": 28,
+      "height": 103.5,
+      "desc": "Precast tower with recessed window strips, notched corners, glass crown and lit halo sign frame"
+     }
+    },
+    {
+     "name": "tower_hotel_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 726,
+     "materials": [
+      "FacadeAlt",
+      "ShopGlass",
+      "WindowGlass",
+      "Concrete",
+      "Trim",
+      "Roof",
+      "Facade",
+      "Emissive",
+      "SignPanel",
+      "LightRed"
+     ]
+    },
+    {
+     "name": "lamp_entrance",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      4.5,
+      17.0
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_podium",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      7.1,
+      14.06
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 24.0,
+      "h": 2.2
+     }
+    },
+    {
+     "name": "sign_crown_front",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      102.2,
+      10.53
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 14.0,
+      "h": 1.3
+     }
+    },
+    {
+     "name": "sign_crown_back",
+     "kind": "empty",
+     "pos": [
+      0.0,
+      102.2,
+      -10.53
+     ],
+     "fwd": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "extras": {
+      "w": 14.0,
+      "h": 1.3
+     }
+    },
+    {
+     "name": "light_red_0",
+     "kind": "empty",
+     "pos": [
+      -12.5,
+      103.4,
+      10.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_1",
+     "kind": "empty",
+     "pos": [
+      12.5,
+      103.4,
+      10.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_2",
+     "kind": "empty",
+     "pos": [
+      12.5,
+      103.4,
+      -10.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "light_red_3",
+     "kind": "empty",
+     "pos": [
+      -12.5,
+      103.4,
+      -10.5
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot_main",
+     "kind": "empty",
+     "pos": [
+      4.0,
+      99.7,
+      2.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "name": "roof_slot_podium",
+     "kind": "empty",
+     "pos": [
+      -14.0,
+      9.0,
+      12.0
+     ],
+     "fwd": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "warehouse": {
+   "kind": "harbor",
+   "footprint_w": 44,
+   "footprint_d": 26,
+   "height": 11.8,
+   "bounds_min": [
+    -22.5,
+    0.0,
+    -13.5
+   ],
+   "bounds_max": [
+    22.5,
+    11.8,
+    17.5
+   ],
+   "desc": "Harbor warehouse: corrugated cladding, gable roof, 4 roller doors on a loading dock with canopy",
+   "footprint_note": "loading dock + canopy add 4.5 m on the front",
+   "dock_height": 1.2,
+   "file": "res://assets/world/buildings/warehouse.glb",
+   "tris_lod0": 484,
+   "tris_lod1": 108,
+   "nodes": [
+    {
+     "name": "warehouse",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 484,
+     "materials": [
+      "Facade",
+      "Cladding",
+      "Concrete",
+      "Shutter",
+      "Trim",
+      "Emissive",
+      "WindowGlass",
+      "Reflector",
+      "Metal",
+      "Roof"
+     ],
+     "extras": {
+      "kind": "harbor",
+      "footprint_w": 44,
+      "footprint_d": 26,
+      "height": 11.8,
+      "desc": "Harbor warehouse: corrugated cladding, gable roof, 4 roller doors on a loading dock with canopy",
+      "footprint_note": "loading dock + canopy add 4.5 m on the front",
+      "dock_height": 1.2
+     }
+    },
+    {
+     "name": "warehouse_lod1",
+     "kind": "mesh",
+     "pos": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "tris": 108,
+     "materials": [
+      "Facade",
+      "Cladding",
+      "Concrete",
+      "Shutter",
+      "Emissive",
+      "WindowGlass",
+      "Roof",
+      "Trim"
+     ]
+    },
+    {
+     "name": "lamp_door0",
+     "kind": "empty",
+     "pos": [
+      -7.75,
+      6.85,
+      13.3
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_door1",
+     "kind": "empty",
+     "pos": [
+      0.75,
+      6.85,
+      13.3
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_door2",
+     "kind": "empty",
+     "pos": [
+      9.25,
+      6.85,
+      13.3
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "lamp_door3",
+     "kind": "empty",
+     "pos": [
+      17.75,
+      6.85,
+      13.3
+     ],
+     "fwd": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "name": "sign_number",
+     "kind": "empty",
+     "pos": [
+      -10.0,
+      8.4,
+      13.05
+     ],
+     "fwd": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "extras": {
+      "w": 3.0,
+      "h": 1.4
+     }
+    },
+    {
+     "name": "light_wall_L",
+     "kind": "empty",
+     "pos": [
+      -21.5,
+      8.6,
+      13.3
+     ],
+     "fwd": [
+      -0.0,
+      -0.4472,
+      0.8944
+     ]
+    },
+    {
+     "name": "light_wall_R",
+     "kind": "empty",
+     "pos": [
+      21.5,
+      8.6,
+      13.3
+     ],
+     "fwd": [
+      -0.0,
+      -0.4472,
+      0.8944
+     ]
+    }
+   ]
+  }
+ }
+}

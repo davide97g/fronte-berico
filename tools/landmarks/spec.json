@@ -1,0 +1,29 @@
+{
+  "_doc": "Curated landmarks (visibility checked with visibility.py). ids = OSM building ids replaced by the model (first one gives the footprint). kind = builder in scripts/world/landmarks.gd. face = where the main front looks: 'road' (nearest race route), 'square:<name>' (a square in squares), or omitted. Heights in metres (real, rounded).",
+  "squares": {"signori": 42466890, "erbe": 101975570, "biade": 23623004},
+  "landmarks": [
+    {"key": "basilica", "name": "Basilica Palladiana", "kind": "basilica", "ids": [138895047], "face": "square:signori", "back": "square:erbe"},
+    {"key": "bissara", "name": "Torre Bissara", "kind": "tower", "ids": [138905188], "p": {"h": 82, "style": "bissara"}},
+    {"key": "girone", "name": "Torre del Girone", "kind": "tower", "ids": [138901610], "p": {"h": 30, "style": "merlons", "color": "brick"}},
+    {"key": "capitaniato", "name": "Loggia del Capitaniato", "kind": "capitaniato", "ids": [138901295], "face": "lm:basilica"},
+    {"key": "colonne", "name": "Colonne di Piazza dei Signori", "kind": "columns", "square": "signori"},
+    {"key": "duomo_vicenza", "name": "Cattedrale di Santa Maria Annunciata", "kind": "cathedral", "ids": [138894828], "face": "road"},
+    {"key": "berico", "name": "Santuario di Monte Berico", "kind": "berico", "ids": [363012780], "face": "road"},
+    {"key": "porta_castello_torre", "name": "Torre di Porta Castello", "kind": "tower", "ids": [138908742], "p": {"h": 40, "style": "scaliger", "color": "brick"}},
+    {"key": "porta_castello", "name": "Porta Castello", "kind": "gate", "ids": [138901606], "face": "road", "p": {"h": 12}},
+    {"key": "felice_fortunato", "name": "Basilica dei Santi Felice e Fortunato", "kind": "church", "ids": [138907607, 138910801], "face": "road", "p": {"campanile": 42, "style": "romanesque"}},
+    {"key": "santa_corona", "name": "Chiesa di Santa Corona", "kind": "church", "ids": [322325578], "face": "road", "p": {"campanile": 40, "style": "gothic"}},
+    {"key": "san_silvestro", "name": "Chiesa di San Silvestro", "kind": "church", "ids": [1442709756], "face": "road", "p": {"campanile": 26, "style": "plain"}},
+    {"key": "san_rocco", "name": "Chiesa di San Rocco", "kind": "church", "ids": [321702573], "face": "road", "p": {"campanile": 28, "style": "renaissance"}},
+    {"key": "scalette", "name": "Arco delle Scalette", "kind": "arch", "ids": [138897054], "face": "road", "p": {"h": 11}},
+    {"key": "porta_santa_lucia", "name": "Porta Santa Lucia", "kind": "gate", "ids": [138736507], "face": "road", "p": {"h": 12}},
+    {"key": "porta_san_bortolo", "name": "Porta San Bortolo", "kind": "gate", "ids": [138726378], "face": "road", "p": {"h": 13}},
+    {"key": "san_vitale", "name": "Duomo di San Vitale", "kind": "church", "ids": [300015823], "face": "road", "p": {"campanile": 52, "style": "neoclassic", "dome": true}},
+    {"key": "san_pietro_mm", "name": "Chiesa di San Pietro", "kind": "church", "ids": [323225122], "face": "road", "p": {"campanile": 36, "style": "neoclassic"}},
+    {"key": "santa_maria_nascente", "name": "Santa Maria Nascente", "kind": "church", "ids": [386758930], "face": "road", "p": {"campanile": 24, "style": "plain"}},
+    {"key": "castello_villa", "name": "Castello di Romeo (della Villa)", "kind": "castle", "p": {"keep": 24, "wall": 9},
+      "pts": [[-5227.58, 1384.86], [-5218.38, 1381.22], [-5210.93, 1381.02], [-5189.65, 1384.45], [-5171.49, 1393.41], [-5182.81, 1408.7], [-5187.65, 1421.7], [-5185.46, 1428.95], [-5193.93, 1431.6], [-5196.07, 1425.0], [-5208.72, 1429.09], [-5214.93, 1430.83], [-5216.97, 1423.39], [-5213.5, 1421.92], [-5217.7, 1406.46], [-5223.91, 1393.83]]},
+    {"key": "castello_bellaguardia", "name": "Castello di Giulietta (della Bellaguardia)", "kind": "castle", "p": {"keep": 30, "wall": 8},
+      "rect": {"c": [-4963, 1666], "size": [58, 24], "deg": 35}}
+  ]
+}
