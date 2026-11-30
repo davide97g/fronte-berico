@@ -72,6 +72,8 @@ var _slide_dir := Vector3.ZERO
 var _mouse := Vector2.ZERO
 var _was_floor := true
 var _auto_fire := false
+var _look_hold := 0.0            ## keyboard look: time the arrows have been held (ramp)
+var _pad_used := false            ## last look came from keys / pad: aim assist on
 var _auto_dir := Vector3.ZERO
 var _auto_t := 0.0
 
@@ -200,7 +202,7 @@ func spawn(pos: Vector3, facing: Vector3) -> void:
 
 
 func take_damage(amount: float, from: Node, head: bool, weapon_id_: String) -> bool:
-	if not alive:
+	if not alive or game._args.has("god"):
 		return false
 	health -= amount
 	hurt_t = 1.0
@@ -246,6 +248,16 @@ func _unhandled_input(e: InputEvent) -> void:
 		var mb := e as InputEventMouseButton
 		if mb.button_index == MOUSE_BUTTON_WHEEL_UP or mb.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			_switch(1 - cur)
+	elif e is InputEventJoypadButton and e.pressed:
+		match (e as InputEventJoypadButton).button_index:
+			JOY_BUTTON_B:
+				_crouch_or_slide()
+			JOY_BUTTON_X:
+				_reload()
+			JOY_BUTTON_Y:
+				_switch(1 - cur)
+			JOY_BUTTON_RIGHT_SHOULDER:
+				_throw()
 	elif e is InputEventKey and e.pressed and not e.echo:
 		match (e as InputEventKey).physical_keycode:
 			KEY_1:
@@ -256,13 +268,66 @@ func _unhandled_input(e: InputEvent) -> void:
 				_reload()
 			KEY_G:
 				_throw()
+			KEY_Q:
+				_switch(1 - cur)
 			KEY_C, KEY_CTRL:
-				if sprinting and is_on_floor() and _slide_t <= 0.0:
-					_slide_t = 0.75
-					_slide_dir = Vector3(velocity.x, 0, velocity.z).normalized()
-					crouching = true
-				else:
-					crouching = not crouching
+				_crouch_or_slide()
+
+
+func _crouch_or_slide() -> void:
+	if sprinting and is_on_floor() and _slide_t <= 0.0:
+		_slide_t = 0.75
+		_slide_dir = Vector3(velocity.x, 0, velocity.z).normalized()
+		crouching = true
+	else:
+		crouching = not crouching
+
+
+## Without a mouse: arrow keys (ramped) and the right stick; returns radians to add (yaw, pitch).
+func _stick_look(delta: float, s_mul: float) -> Vector2:
+	var k := Vector2(float(Input.is_physical_key_pressed(KEY_RIGHT)) - float(Input.is_physical_key_pressed(KEY_LEFT)),
+		float(Input.is_physical_key_pressed(KEY_DOWN)) - float(Input.is_physical_key_pressed(KEY_UP)))
+	var j := Vector2(Input.get_joy_axis(0, JOY_AXIS_RIGHT_X), Input.get_joy_axis(0, JOY_AXIS_RIGHT_Y))
+	if j.length() < 0.15:
+		j = Vector2.ZERO
+	else:
+		j = j.normalized() * pow((j.length() - 0.15) / 0.85, 1.6)   # dead zone + response curve
+	var v := k + j
+	if v == Vector2.ZERO:
+		_look_hold = 0.0
+		return Vector2.ZERO
+	_pad_used = true
+	_look_hold += delta
+	var ramp := lerpf(0.35, 1.0, clampf(_look_hold / 0.35, 0.0, 1.0)) if k != Vector2.ZERO else 1.0
+	var speed := Vector2(2.6, 1.8) * s_mul * ramp
+	return Vector2(-v.x * speed.x, -v.y * speed.y) * delta
+
+
+## Light aim assist for keys / pad: slows the turn and drifts onto an enemy near the crosshair.
+func _aim_assist(delta: float) -> void:
+	if not _pad_used or not alive:
+		return
+	var fwd := -cam.global_basis.z
+	var best: Node3D = null
+	var best_a := deg_to_rad(6.0 if ads > 0.5 else 4.0)
+	for f in game.fighters():
+		if f == self or not f.alive or f.team == team:
+			continue
+		var to: Vector3 = f.chest() - eye()
+		if to.length() > 70.0:
+			continue
+		var a := fwd.angle_to(to.normalized())
+		if a < best_a and game.los(eye(), f.chest(), []):
+			best_a = a
+			best = f
+	if best == null:
+		return
+	var to2: Vector3 = best.chest() - eye()
+	var want_yaw := atan2(-to2.x, -to2.z)
+	var want_pitch := atan2(to2.y, Vector2(to2.x, to2.z).length())
+	var k := minf(1.0, delta * (3.5 if ads > 0.5 else 1.8))
+	_yaw = lerp_angle(_yaw, want_yaw, k)
+	_pitch = lerpf(_pitch, want_pitch, k)
 
 
 func _physics_process(delta: float) -> void:
@@ -287,9 +352,16 @@ func _physics_process(delta: float) -> void:
 		_autopilot(delta)
 	# look
 	var s := sens * lerpf(1.0, float(d.ads_fov) / FOV, ads)
+	if _mouse != Vector2.ZERO:
+		_pad_used = false
 	_yaw -= _mouse.x * s
 	_pitch = clampf(_pitch - _mouse.y * s, -1.45, 1.45)
 	_mouse = Vector2.ZERO
+	if on:
+		var sl := _stick_look(delta, lerpf(1.0, 0.5, ads))
+		_yaw += sl.x
+		_pitch = clampf(_pitch + sl.y, -1.45, 1.45)
+		_aim_assist(delta)
 	# recoil: kick applied over a few frames, partial recovery
 	var kick := _recoil * minf(1.0, delta * 18.0)
 	_recoil -= kick
@@ -308,12 +380,19 @@ func _physics_process(delta: float) -> void:
 		iv = Vector2(
 			float(Input.is_physical_key_pressed(KEY_D)) - float(Input.is_physical_key_pressed(KEY_A)),
 			float(Input.is_physical_key_pressed(KEY_S)) - float(Input.is_physical_key_pressed(KEY_W)))
+		var ls := Vector2(Input.get_joy_axis(0, JOY_AXIS_LEFT_X), Input.get_joy_axis(0, JOY_AXIS_LEFT_Y))
+		if ls.length() > 0.2:
+			iv += ls
+		iv = iv.limit_length(1.0)
+	if game._args.has("walk"):        # tests: walk forward while turning slowly
+		iv = Vector2(0, -1)
+		_yaw += delta * 0.35
 	var wish := (global_basis * Vector3(iv.x, 0, iv.y))
 	if _auto_dir != Vector3.ZERO and not _auto_fire:
 		wish = _auto_dir
 	wish.y = 0
 	wish = wish.normalized() if wish.length() > 0.01 else Vector3.ZERO
-	sprinting = on and Input.is_physical_key_pressed(KEY_SHIFT) and iv.y < -0.1 and ads < 0.3 and reloading <= 0.0 and not crouching
+	sprinting = on and (Input.is_physical_key_pressed(KEY_SHIFT) or Input.is_joy_button_pressed(0, JOY_BUTTON_LEFT_STICK)) and iv.y < -0.1 and ads < 0.3 and reloading <= 0.0 and not crouching
 	if sprinting and crouching and _slide_t <= 0.0:
 		crouching = false
 	var spd := WALK
@@ -330,7 +409,7 @@ func _physics_process(delta: float) -> void:
 	velocity.x = move_toward(velocity.x, target.x, accel * delta)
 	velocity.z = move_toward(velocity.z, target.z, accel * delta)
 	if is_on_floor():
-		if on and Input.is_physical_key_pressed(KEY_SPACE) and not crouching:
+		if on and (Input.is_physical_key_pressed(KEY_SPACE) or Input.is_joy_button_pressed(0, JOY_BUTTON_A)) and not crouching:
 			velocity.y = JUMP
 		else:
 			velocity.y = -0.5
@@ -421,7 +500,8 @@ func _blocked_above() -> bool:
 
 func _weapon(delta: float, on: bool) -> void:
 	var d := def()
-	var want_ads := on and Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) and not sprinting and reloading <= 0.0 and switching <= 0.0
+	var want_ads := on and (Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) or Input.is_physical_key_pressed(KEY_E) \
+		or Input.get_joy_axis(0, JOY_AXIS_TRIGGER_LEFT) > 0.4) and not sprinting and reloading <= 0.0 and switching <= 0.0
 	ads = move_toward(ads, 1.0 if want_ads else 0.0, delta / float(d.ads_time))
 	if game._args.has("force_ads"):
 		ads = float(game._args.force_ads)
@@ -443,7 +523,8 @@ func _weapon(delta: float, on: bool) -> void:
 			a[1] -= take
 			Sfx.play("mag_in", -6.0)
 		return
-	var pressed := on and ((Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED) or _auto_fire)
+	var pressed := on and ((Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED)
+		or Input.is_physical_key_pressed(KEY_F) or Input.get_joy_axis(0, JOY_AXIS_TRIGGER_RIGHT) > 0.4 or _auto_fire)
 	var hv := Vector2(velocity.x, velocity.z).length()
 	var base_spread: float = lerpf(float(d.spread), float(d.ads_spread), ads)
 	var move_pen := clampf(hv / SPRINT, 0.0, 1.0) * (2.0 if ads < 0.5 else 0.5) + (2.5 if not is_on_floor() else 0.0)

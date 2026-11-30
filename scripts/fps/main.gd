@@ -146,6 +146,7 @@ func _build_menu() -> void:
 		Sfx.play("ui")
 		_start())
 	box.add_child(go)
+	go.call_deferred("grab_focus")       # keyboard / pad: Enter or A starts
 	box.add_child(_spacer(6))
 	var ml := Label.new()
 	ml.text = "MULTIGIOCATORE"
@@ -179,7 +180,7 @@ func _build_menu() -> void:
 	_status.add_theme_font_size_override("font_size", 15)
 	box.add_child(_status)
 	var help := Label.new()
-	help.text = "WASD muovi · Shift scatto · C/Ctrl accovacciati (in scatto: scivolata) · Spazio salta\nTasto dx mira · Sx spara · R ricarica · 1/2 o rotella cambia arma · G granata · Tab punteggi · Esc pausa"
+	help.text = "WASD muovi · Shift scatto · C/Ctrl accovacciati (in scatto: scivolata) · Spazio salta · R ricarica · G granata\nMouse: guarda, sx spara, dx mira, rotella arma  ·  Senza mouse: frecce guardano, F spara, E mira, Q cambia arma\nGamepad: stick, R2 spara, L2 mira, A salta, B accovacciati, X ricarica, Y arma, R1 granata · Tab punteggi · Esc pausa"
 	help.add_theme_font_override("font", FONT_MONO)
 	help.add_theme_font_size_override("font_size", 16)
 	help.add_theme_color_override("font_color", Color(1, 1, 1, 0.55))
@@ -262,6 +263,12 @@ func _start() -> void:
 	hl.layer = 2
 	add_child(hl)
 	hl.add_child(hud)
+	if opts.has("flick") and game.player:
+		_flicker_test(hl, _overlay)
+		return
+	if opts.has("zf") and game.player:
+		_zfight_test(hl, _overlay)
+		return
 	if opts.has("shot") and game.player:
 		_shoot_screens()
 	if opts.has("pose") and game.player:
@@ -270,6 +277,96 @@ func _start() -> void:
 		var pz := float(v[1])
 		var yaw := deg_to_rad(float(v[2])) if v.size() > 2 else 0.0
 		game.player.spawn(Vector3(px, game.ow.height(px, pz) + 0.2, pz), Vector3(-sin(yaw), 0, -cos(yaw)))
+
+
+## --zf out.png --shot-tour x,z,yaw;…: z-fighting probe. Freezes the match, grabs the frame, moves
+## the camera 2 cm sideways, grabs again; pixels that change a lot for a 2 cm move are surfaces
+## fighting for the same depth. Prints the count and writes a red mask per pose.
+## --flick out.png --walk --shot-tour …: shimmer probe while walking. Three consecutive frames:
+## a pixel that goes bright-dark-bright (or the reverse) by > 0.1 is flickering; smooth motion
+## only drifts one way. Prints the share of flickering samples, writes a red mask.
+func _flicker_test(hud_layer: CanvasLayer, vm_layer: CanvasLayer) -> void:
+	hud_layer.visible = false
+	vm_layer.visible = false
+	var poses: PackedStringArray = str(opts.get("shot_tour", "0,0,0")).split(";")
+	var i := 0
+	var total := 0.0
+	for pose in poses:
+		var v := pose.split(",")
+		var px := float(v[0])
+		var pz := float(v[1])
+		game.player.spawn(Vector3(px, game.ow.height(px, pz) + 0.2, pz), Vector3(-sin(deg_to_rad(float(v[2]))), 0, -cos(deg_to_rad(float(v[2])))))
+		await get_tree().create_timer(1.2).timeout
+		var bad := 0
+		var n := 0
+		var mask: Image
+		for rep in 4:
+			var fr: Array[Image] = []
+			for k in 3:
+				await RenderingServer.frame_post_draw
+				fr.append(get_viewport().get_texture().get_image())
+				if rep == 0 and i == 0:
+					var cg: Transform3D = game.player.cam.get_global_transform_interpolated()
+					print("  cam frame %d: pos %s yaw %.4f  physics_frames %d" % [k, cg.origin, game.player.rotation.y, Engine.get_physics_frames()])
+			if mask == null:
+				mask = Image.create(fr[0].get_width(), fr[0].get_height(), false, Image.FORMAT_RGB8)
+			for y in range(0, fr[0].get_height(), 3):
+				for x in range(0, fr[0].get_width(), 3):
+					var a := fr[0].get_pixel(x, y).get_luminance()
+					var b := fr[1].get_pixel(x, y).get_luminance()
+					var c := fr[2].get_pixel(x, y).get_luminance()
+					n += 1
+					if (b - a > 0.1 and b - c > 0.1) or (a - b > 0.1 and c - b > 0.1):
+						bad += 1
+						mask.set_pixel(x, y, Color(1, 0.1, 0.1))
+					elif rep == 0:
+						mask.set_pixel(x, y, Color(a * 0.4, a * 0.4, a * 0.4))
+		var share := 100.0 * bad / maxf(n, 1)
+		total += share
+		var out := str(opts.flick).replace(".png", "_%d.png" % i)
+		mask.save_png(out)
+		print("flicker pose %d: %.2f%% samples -> %s" % [i, share, out])
+		i += 1
+	print("flicker mean: %.2f%%" % (total / maxf(poses.size(), 1)))
+	get_tree().quit()
+
+
+func _zfight_test(hud_layer: CanvasLayer, vm_layer: CanvasLayer) -> void:
+	game.running = false
+	hud_layer.visible = false
+	vm_layer.visible = false
+	var poses: PackedStringArray = str(opts.get("shot_tour", "0,0,0")).split(";")
+	var i := 0
+	for pose in poses:
+		var v := pose.split(",")
+		var px := float(v[0])
+		var pz := float(v[1])
+		game.player.spawn(Vector3(px, game.ow.height(px, pz) + 0.2, pz), Vector3(-sin(deg_to_rad(float(v[2]))), 0, -cos(deg_to_rad(float(v[2])))))
+		await get_tree().create_timer(1.5).timeout
+		var cam: Camera3D = game.player.cam
+		await RenderingServer.frame_post_draw
+		var a := get_viewport().get_texture().get_image()
+		cam.position.x += float(opts.get("zf_move", 0.02))
+		for k in 3:
+			await RenderingServer.frame_post_draw
+		var b := get_viewport().get_texture().get_image()
+		cam.position.x -= float(opts.get("zf_move", 0.02))
+		var mask := Image.create(a.get_width(), a.get_height(), false, Image.FORMAT_RGB8)
+		var bad := 0
+		for y in range(0, a.get_height(), 2):
+			for x in range(0, a.get_width(), 2):
+				var d := absf(a.get_pixel(x, y).get_luminance() - b.get_pixel(x, y).get_luminance())
+				if d > 0.12:
+					bad += 1
+					mask.set_pixel(x, y, Color(1, 0.1, 0.1))
+				else:
+					var l := a.get_pixel(x, y).get_luminance() * 0.4
+					mask.set_pixel(x, y, Color(l, l, l))
+		var out := str(opts.zf).replace(".png", "_%d.png" % i)
+		mask.save_png(out)
+		print("zf pose %d: %d flickering samples -> %s" % [i, bad, out])
+		i += 1
+	get_tree().quit()
 
 
 ## --shot out.png [--shot-after s]: grab the screen (HUD included) and quit. Several poses
@@ -290,6 +387,13 @@ func _shoot_screens() -> void:
 			if v.size() > 3:
 				game.player._pitch = deg_to_rad(float(v[3]))
 		await get_tree().create_timer(float(opts.get("shot_after", 4.0))).timeout
+		if opts.has("seq"):     # N consecutive frames (flicker hunting)
+			for k in int(opts.seq):
+				await RenderingServer.frame_post_draw
+				get_viewport().get_texture().get_image().save_png(out.replace(".png", "_f%02d.png" % k))
+			print("seq: ", out)
+			get_tree().quit()
+			return
 		await RenderingServer.frame_post_draw
 		var img := get_viewport().get_texture().get_image()
 		var path := out if poses.size() == 1 else out.replace(".png", "_%d.png" % i)
@@ -410,6 +514,9 @@ func _unhandled_input(e: InputEvent) -> void:
 			return
 		if k == KEY_ESCAPE:
 			_toggle_pause()
+	elif e is InputEventJoypadButton and e.pressed and (e as InputEventJoypadButton).button_index == JOY_BUTTON_START:
+		if game.running:
+			_toggle_pause()
 	elif e is InputEventMouseButton and e.pressed and _pause == null and game.running:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
@@ -449,6 +556,8 @@ func _toggle_pause() -> void:
 		b.custom_minimum_size = Vector2(0, 56)
 		b.pressed.connect(it[1])
 		v.add_child(b)
+		if v.get_child_count() == 1:
+			b.call_deferred("grab_focus")
 
 
 func _restart(play: bool) -> void:

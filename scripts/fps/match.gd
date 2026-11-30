@@ -178,7 +178,12 @@ func _tune_env() -> void:
 	e.ssao_enabled = true
 	e.ssao_radius = 1.6
 	e.ssao_intensity = 2.2
-	e.ssil_enabled = true
+	e.ssil_enabled = false            # half-res SSIL shimmers while moving
+	e.volumetric_fog_enabled = false  # same with the reprojected fog: plain depth fog instead
+	e.fog_enabled = true
+	e.fog_light_color = Color(0.72, 0.76, 0.82)
+	e.fog_density = 0.0016
+	e.fog_aerial_perspective = 0.4
 	e.glow_enabled = true
 	e.glow_intensity = 0.4
 	e.glow_bloom = 0.05
@@ -190,7 +195,8 @@ func _tune_env() -> void:
 		var l := n as DirectionalLight3D
 		l.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
 		l.directional_shadow_max_distance = 220.0
-		l.shadow_blur = 1.2
+		l.shadow_blur = 1.0
+		l.directional_shadow_blend_splits = true
 
 
 func _walls() -> void:

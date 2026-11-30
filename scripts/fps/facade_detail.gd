@@ -280,33 +280,66 @@ func _material(kind: String) -> Material:
 	return m
 
 
+const CELL := 60.0              ## MultiMesh chunk size: culling + visibility range per chunk
+const FAR := 140.0              ## past this the painted facade alone reads fine (and does not shimmer)
+
+
 func _commit() -> void:
+	var mats := {}
 	for kind: String in _parts:
-		var list: Array = _parts[kind]
-		var mm := MultiMesh.new()
-		mm.transform_format = MultiMesh.TRANSFORM_3D
-		mm.use_colors = true
-		if kind == "pipe":
-			var cm := CylinderMesh.new()
-			cm.top_radius = 0.5
-			cm.bottom_radius = 0.5
-			cm.height = 1.0
-			cm.radial_segments = 8
-			cm.rings = 1
-			mm.mesh = cm
-		else:
-			var bm := BoxMesh.new()
-			bm.size = Vector3.ONE
-			mm.mesh = bm
-		mm.instance_count = list.size()
-		for i in list.size():
-			mm.set_instance_transform(i, list[i][0])
-			mm.set_instance_color(i, list[i][1])
-		var mmi := MultiMeshInstance3D.new()
-		mmi.name = "Facade_" + kind
-		mmi.multimesh = mm
-		mmi.material_override = _material(kind)
-		mmi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if kind in ["cornice", "stone", "awning", "shutter"] else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		mmi.visibility_range_end = 420.0
-		add_child(mmi)
+		mats[kind] = _material(kind)
+		var cells := {}
+		for it: Array in _parts[kind]:
+			var o: Vector3 = (it[0] as Transform3D).origin
+			var k := Vector2i(floori(o.x / CELL), floori(o.z / CELL))
+			if not cells.has(k):
+				cells[k] = []
+			cells[k].append(it)
+		for k: Vector2i in cells:
+			var list: Array = cells[k]
+			var centre := Vector3((k.x + 0.5) * CELL, 0, (k.y + 0.5) * CELL)
+			var mm := MultiMesh.new()
+			mm.transform_format = MultiMesh.TRANSFORM_3D
+			mm.use_colors = true
+			mm.mesh = _unit_mesh(kind)
+			mm.instance_count = list.size()
+			for i in list.size():
+				var xf: Transform3D = list[i][0]
+				xf.origin -= centre
+				mm.set_instance_transform(i, xf)
+				mm.set_instance_color(i, list[i][1])
+			var mmi := MultiMeshInstance3D.new()
+			mmi.name = "Facade_%s_%d_%d" % [kind, k.x, k.y]
+			mmi.multimesh = mm
+			mmi.position = centre
+			mmi.material_override = mats[kind]
+			mmi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if kind in ["cornice", "stone", "awning", "shutter"] else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			# small parts go first; bands and awnings (big, cheap) a little later
+			var far := FAR if kind in ["reveal", "rail", "iron", "pipe", "shutter"] else FAR * 1.6
+			mmi.visibility_range_end = far
+			mmi.visibility_range_end_margin = 25.0
+			mmi.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF
+			add_child(mmi)
 	_parts.clear()
+
+
+var _meshes := {}
+func _unit_mesh(kind: String) -> Mesh:
+	var key := "pipe" if kind == "pipe" else "box"
+	if _meshes.has(key):
+		return _meshes[key]
+	var m: Mesh
+	if key == "pipe":
+		var cm := CylinderMesh.new()
+		cm.top_radius = 0.5
+		cm.bottom_radius = 0.5
+		cm.height = 1.0
+		cm.radial_segments = 8
+		cm.rings = 1
+		m = cm
+	else:
+		var bm := BoxMesh.new()
+		bm.size = Vector3.ONE
+		m = bm
+	_meshes[key] = m
+	return m
